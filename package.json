@@ -1,0 +1,33 @@
+{
+  "name": "@raihnodev/readme-forge",
+  "version": "1.0.0",
+  "description": "CLI que gera um README.md profissional com badges, seções e estrutura pronta.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "readme-forge": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test"
+  },
+  "keywords": ["readme", "generator", "cli", "documentation", "badges", "typescript"],
+  "author": "RaihNoDev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RaihNoDev2/readme-forge.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
